@@ -1,0 +1,291 @@
+{
+  "departments": [
+    {
+      "name": "Data Science",
+      "description": "Machine learning, analytics and AI products."
+    },
+    {
+      "name": "Engineering",
+      "description": "Backend, frontend and platform engineering."
+    },
+    {
+      "name": "Product",
+      "description": "Product management and design."
+    },
+    {
+      "name": "Human Resources",
+      "description": "Hiring, onboarding and people operations."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Alpha",
+      "description": "Graph RAG powered internal knowledge assistant using FastAPI, Neo4j and pgvector.",
+      "department": "Data Science",
+      "status": "active"
+    },
+    {
+      "name": "Project Beta",
+      "description": "Customer churn prediction model with real-time scoring APIs.",
+      "department": "Data Science",
+      "status": "active"
+    },
+    {
+      "name": "Project Gamma",
+      "description": "Migration of the monolith to microservices on Kubernetes.",
+      "department": "Engineering",
+      "status": "active"
+    },
+    {
+      "name": "Project Delta",
+      "description": "New self-serve onboarding flow for enterprise customers.",
+      "department": "Product",
+      "status": "planning"
+    },
+    {
+      "name": "Project Omega",
+      "description": "Internal HR portal for leave management and payroll queries.",
+      "department": "Human Resources",
+      "status": "completed"
+    }
+  ],
+  "employees": [
+    {
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@acme.com",
+      "role": "Engineering Manager",
+      "department": "Engineering",
+      "manager_email": "",
+      "skills": [
+        "Python",
+        "System Design",
+        "Kubernetes",
+        "Leadership"
+      ],
+      "projects": [
+        "Project Gamma"
+      ]
+    },
+    {
+      "name": "Priya Nair",
+      "email": "priya.nair@acme.com",
+      "role": "Data Science Manager",
+      "department": "Data Science",
+      "manager_email": "",
+      "skills": [
+        "Machine Learning",
+        "Python",
+        "Team Management"
+      ],
+      "projects": [
+        "Project Alpha",
+        "Project Beta"
+      ]
+    },
+    {
+      "name": "Amit Verma",
+      "email": "amit.verma@acme.com",
+      "role": "Senior Backend Engineer",
+      "department": "Engineering",
+      "manager_email": "rahul.sharma@acme.com",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "projects": [
+        "Project Gamma"
+      ]
+    },
+    {
+      "name": "Sneha Iyer",
+      "email": "sneha.iyer@acme.com",
+      "role": "ML Engineer",
+      "department": "Data Science",
+      "manager_email": "priya.nair@acme.com",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Neo4j",
+        "LangChain",
+        "Vector Databases"
+      ],
+      "projects": [
+        "Project Alpha"
+      ]
+    },
+    {
+      "name": "Vikram Singh",
+      "email": "vikram.singh@acme.com",
+      "role": "Data Scientist",
+      "department": "Data Science",
+      "manager_email": "priya.nair@acme.com",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Statistics"
+      ],
+      "projects": [
+        "Project Beta"
+      ]
+    },
+    {
+      "name": "Ananya Rao",
+      "email": "ananya.rao@acme.com",
+      "role": "Backend Engineer",
+      "department": "Engineering",
+      "manager_email": "rahul.sharma@acme.com",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Neo4j",
+        "Redis"
+      ],
+      "projects": [
+        "Project Gamma",
+        "Project Alpha"
+      ]
+    },
+    {
+      "name": "Karan Mehta",
+      "email": "karan.mehta@acme.com",
+      "role": "DevOps Engineer",
+      "department": "Engineering",
+      "manager_email": "rahul.sharma@acme.com",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "CI/CD",
+        "Terraform"
+      ],
+      "projects": [
+        "Project Gamma"
+      ]
+    },
+    {
+      "name": "Divya Patel",
+      "email": "divya.patel@acme.com",
+      "role": "Product Manager",
+      "department": "Product",
+      "manager_email": "",
+      "skills": [
+        "Product Strategy",
+        "SQL",
+        "User Research"
+      ],
+      "projects": [
+        "Project Delta"
+      ]
+    },
+    {
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@acme.com",
+      "role": "Frontend Engineer",
+      "department": "Engineering",
+      "manager_email": "rahul.sharma@acme.com",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Streamlit",
+        "TypeScript"
+      ],
+      "projects": [
+        "Project Delta"
+      ]
+    },
+    {
+      "name": "Meera Krishnan",
+      "email": "meera.krishnan@acme.com",
+      "role": "HR Business Partner",
+      "department": "Human Resources",
+      "manager_email": "",
+      "skills": [
+        "Recruitment",
+        "Onboarding",
+        "Employee Relations"
+      ],
+      "projects": [
+        "Project Omega"
+      ]
+    },
+    {
+      "name": "Arjun Das",
+      "email": "arjun.das@acme.com",
+      "role": "Junior Data Scientist",
+      "department": "Data Science",
+      "manager_email": "priya.nair@acme.com",
+      "skills": [
+        "Python",
+        "Pandas",
+        "SQL"
+      ],
+      "projects": [
+        "Project Beta"
+      ]
+    },
+    {
+      "name": "Nisha Reddy",
+      "email": "nisha.reddy@acme.com",
+      "role": "QA Engineer",
+      "department": "Engineering",
+      "manager_email": "rahul.sharma@acme.com",
+      "skills": [
+        "Python",
+        "Selenium",
+        "API Testing",
+        "Postman"
+      ],
+      "projects": [
+        "Project Gamma",
+        "Project Delta"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "title": "Ananya Rao - Profile Summary",
+      "doc_type": "employee",
+      "related_entity": "Ananya Rao",
+      "content": "Ananya Rao is a Backend Engineer in the Engineering department reporting to Rahul Sharma. Her skills include Python, FastAPI, Neo4j and Redis. She splits her time between Project Gamma, where she owns the notification service, and Project Alpha, where she built the Neo4j graph layer and relationship APIs. Given her combined FastAPI and Neo4j experience, she is the natural backup for Sneha Iyer on Project Alpha's graph components."
+    },
+    {
+      "title": "Employee Handbook - Leave Policy",
+      "doc_type": "policy",
+      "related_entity": "Human Resources",
+      "content": "All full-time employees are entitled to 24 days of paid annual leave per calendar year, plus 10 public holidays. Sick leave is 12 days per year and does not carry over. Parental leave is 26 weeks for primary caregivers and 8 weeks for secondary caregivers. Leave requests must be submitted through the HR portal (Project Omega) at least 5 working days in advance for planned leave. Unused annual leave up to 8 days may be carried into the next year. For questions contact Meera Krishnan, HR Business Partner."
+    },
+    {
+      "title": "Onboarding Guide for New Engineers",
+      "doc_type": "policy",
+      "related_entity": "Engineering",
+      "content": "New engineers joining the Engineering department should complete the following in their first two weeks: set up local development with Docker and docker compose, get access to the GitHub organisation, complete security training, and pair with a buddy. Backend engineers work primarily with Python, FastAPI and PostgreSQL. The platform team uses Kubernetes on AWS managed by Karan Mehta. All services must pass CI checks in GitHub Actions before merging to main. Rahul Sharma holds weekly 1:1s with every new joiner during their first month."
+    },
+    {
+      "title": "Project Alpha - Technical Overview",
+      "doc_type": "project",
+      "related_entity": "Project Alpha",
+      "content": "Project Alpha is the company's internal Employee Knowledge Assistant. It is built with FastAPI as the backend framework, Neo4j as the graph database for storing entities and relationships, and PostgreSQL with the pgvector extension as the vector store for document embeddings. The system uses OpenAI's gpt-4o-mini for answer generation and text-embedding-3-small for creating 1536-dimensional embeddings. Sneha Iyer is the technical lead for Project Alpha and designed the Graph RAG pipeline. Ananya Rao built the Neo4j integration layer and the relationship query APIs. The project is sponsored by the Data Science department under Priya Nair. Key milestones: MVP completed in June 2026, production rollout planned for September 2026. The retrieval flow combines cosine-similarity vector search over document chunks with Cypher-based graph traversal, then feeds both contexts to the LLM."
+    },
+    {
+      "title": "Project Beta - Churn Model Summary",
+      "doc_type": "project",
+      "related_entity": "Project Beta",
+      "content": "Project Beta delivers a customer churn prediction service. Vikram Singh built the gradient boosting model achieving an AUC of 0.89 on the holdout set. Arjun Das prepared the feature pipelines using Pandas and SQL over the analytics warehouse. Priya Nair oversees the project as Data Science Manager. The model is served via a FastAPI endpoint and retrained weekly. Known risk: feature drift in the payments data source; a monitoring dashboard is planned for Q4 2026."
+    },
+    {
+      "title": "Project Gamma - Microservices Migration Plan",
+      "doc_type": "project",
+      "related_entity": "Project Gamma",
+      "content": "Project Gamma migrates the legacy monolith to microservices running on Kubernetes. Rahul Sharma is the engineering lead. Amit Verma owns the order and billing services built with FastAPI and PostgreSQL. Ananya Rao owns the notification service using Redis streams. Karan Mehta manages the Kubernetes clusters, Terraform infrastructure and the GitHub Actions CI/CD pipelines deploying to AWS EKS. Nisha Reddy leads QA with automated API test suites in Postman and Selenium-based regression tests. Target completion: December 2026."
+    },
+    {
+      "title": "Sneha Iyer - Profile Summary",
+      "doc_type": "employee",
+      "related_entity": "Sneha Iyer",
+      "content": "Sneha Iyer is an ML Engineer in the Data Science department, reporting to Priya Nair. She has 6 years of experience in machine learning engineering. Her core skills include Python, FastAPI, Neo4j, LangChain and vector databases such as pgvector and Qdrant. She is the technical lead of Project Alpha, the Graph RAG knowledge assistant. Previously she built the internal semantic search prototype that Project Alpha is based on. She mentors Arjun Das on ML engineering practices and runs the internal RAG study group."
+    }
+  ]
+}
